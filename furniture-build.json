@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/playcanvas/supersplat",
+  "commit": "ba3678ef730afa802f06954d0d65619c1b588bd0",
+  "version": "3.9.2",
+  "localAdapter": "src/furniture-cleanup.ts",
+  "policy": "deletion-only; source row IDs; protected shadow; no WebMCP in cleanup mode"
+}
